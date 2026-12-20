@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Малярно-кузовные работы в Колпино. Кузовной ремонт и покраска легковых автомобилей и коммерческого транспорта.">
+  <meta name="theme-color" content="#f3f4f4">
+  <title>АВТОКУЗОFF — кузовной ремонт и покраска в Колпино</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Автокузофф, на главную"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>АВТОКУЗО<span class="red">FF</span><small>КУЗОВНАЯ МАСТЕРСКАЯ</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span class="sr-only">Меню</span></button>
+      <nav id="nav" class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a><a href="#works">До и после</a><a href="#process">Как работаем</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-link" href="https://vk.ru/avtokuzoff" target="_blank" rel="noopener">Мы ВКонтакте <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-top"><div class="hero-copy"><p class="location"><span class="dot"></span> Санкт-Петербург · Колпино</p><h1>Кузовной ремонт<br>и покраска <span class="red">авто.</span></h1></div>
+        <div class="hero-action"><p>Малярно-кузовные работы для легковых автомобилей и коммерческого транспорта.</p><a class="button" href="#estimate">Оценить ремонт по фото <span>↗</span></a><a class="text-link" href="#works">Посмотреть до и после <span>↓</span></a></div>
+      </div>
+      <div class="compare hero-compare" style="--split: 48%">
+        <img src="assets/car-after.webp" alt="Восстановленный кузов автомобиля">
+        <img class="before" src="assets/car-before.webp" alt="Повреждение крыла и двери автомобиля">
+        <div class="compare-label left">ДО РЕМОНТА</div><div class="compare-label right">ПОСЛЕ РЕМОНТА</div>
+        <div class="compare-line" aria-hidden="true"><span>‹ &nbsp; ›</span></div>
+        <input type="range" min="0" max="100" value="48" aria-label="Сравнить автомобиль до и после ремонта">
+      </div>
+      <div class="hero-caption"><span><span class="red">●</span> Сравните состояние кузова, перемещая ползунок</span><span class="demo-label">Демонстрационная визуализация</span></div>
+    </section>
+    <section class="section shell" id="services">
+      <div class="section-head"><h2>Работаем с кузовом</h2><p>Два направления ремонта для вашего автомобиля.</p></div>
+      <div class="vehicle-grid">
+        <article class="vehicle"><img src="assets/car-after.webp" alt="Легковой автомобиль в мастерской" loading="lazy"><div><h3>Легковые автомобили</h3><a href="#estimate" class="arrow-link" aria-label="Оценить ремонт легкового автомобиля">↗</a></div></article>
+        <article class="vehicle"><img src="assets/van-after.webp" alt="Коммерческий фургон в мастерской" loading="lazy"><div><h3>Коммерческий транспорт</h3><a href="#estimate" class="arrow-link" aria-label="Оценить ремонт коммерческого транспорта">↗</a></div></article>
+      </div>
+      <div class="service-list">
+        <div class="service-item"><h3>Кузовной ремонт</h3><p>Восстановление повреждённых элементов кузова.</p><a href="#estimate" aria-label="Уточнить стоимость кузовного ремонта">↗</a></div>
+        <div class="service-item"><h3>Малярные работы</h3><p>Покраска кузова и отдельных деталей.</p><a href="#estimate" aria-label="Уточнить стоимость малярных работ">↗</a></div>
+        <div class="service-item"><h3>Восстановление после повреждений</h3><p>Оценка объёма ремонта по состоянию автомобиля.</p><a href="#estimate" aria-label="Уточнить стоимость восстановления">↗</a></div>
+      </div>
+    </section>
+    <section class="work-section" id="works">
+      <div class="shell section">
+        <div class="section-head"><h2>Результат виден<br>на кузове.</h2><p>Сравните, как меняется внешний вид автомобиля после кузовного ремонта и покраски.</p></div>
+        <div class="filter" role="group" aria-label="Тип транспорта"><button class="active" type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="car" aria-pressed="false">Легковые</button><button type="button" data-filter="van" aria-pressed="false">Коммерческие</button></div>
+        <div class="work-grid">
+          <article class="work-card" data-type="car"><div class="compare" style="--split:50%"><img src="assets/car-after.webp" alt="Седан после восстановления" loading="lazy"><img class="before" src="assets/car-before.webp" alt="Седан с повреждениями перед ремонтом" loading="lazy"><span class="compare-label left">ДО</span><span class="compare-label right">ПОСЛЕ</span><div class="compare-line" aria-hidden="true"><span>‹ ›</span></div><input type="range" min="0" max="100" value="50" aria-label="Сравнить кузов легкового автомобиля"></div><div class="work-title"><h3>Крыло и дверь</h3><p>Легковой автомобиль · пример восстановления</p></div></article>
+          <article class="work-card" data-type="van"><div class="compare" style="--split:50%"><img src="assets/van-after.webp" alt="Фургон после восстановления" loading="lazy"><img class="before" src="assets/van-before.webp" alt="Фургон с повреждениями боковины" loading="lazy"><span class="compare-label left">ДО</span><span class="compare-label right">ПОСЛЕ</span><div class="compare-line" aria-hidden="true"><span>‹ ›</span></div><input type="range" min="0" max="100" value="50" aria-label="Сравнить кузов коммерческого автомобиля"></div><div class="work-title"><h3>Боковая панель</h3><p>Коммерческий транспорт · пример восстановления</p></div></article>
+        </div>
+        <p class="work-note">Изображения демонстрационные, созданы с помощью ИИ. Фотографии реальных работ появятся после согласования с мастерской.</p>
+      </div>
+    </section>
+    <section id="estimate" class="estimate-section shell section">
+      <div class="estimate-copy"><p class="location"><span class="dot"></span> Онлайн-обращение</p><h2>Сколько будет<br>стоить ремонт?</h2><p>Укажите автомобиль и приложите снимки повреждений. Подготовьте обращение для мастера ВКонтакте.</p><div class="photo-tip"><span class="tip-icon" aria-hidden="true">⌖</span><div><strong>Как сделать фото</strong><p>Общий вид автомобиля и несколько крупных планов повреждённых деталей при хорошем освещении.</p></div></div></div>
+      <form class="estimate-form" id="estimate-form">
+        <label for="model">Марка и модель автомобиля</label><input id="model" name="model" required placeholder="Например, Volkswagen Polo" autocomplete="off">
+        <label for="type">Тип транспорта</label><select id="type" name="type"><option>Легковой автомобиль</option><option>Коммерческий транспорт</option></select>
+        <label for="damage">Что повреждено?</label><textarea id="damage" name="damage" rows="3" placeholder="Например, вмятина на двери и царапина на крыле" required></textarea>
+        <label for="photos">Фотографии повреждений</label>
+        <div class="upload"><input type="file" id="photos" name="photos" accept="image/*" multiple><div class="upload-content" aria-hidden="true"><span>＋</span><strong>Добавьте фотографии</strong><small>До 8 изображений, до 10 МБ каждое</small></div></div>
+        <div id="preview" class="preview" aria-live="polite"></div><p class="form-help" id="file-error" role="status"></p>
+        <label for="contact">Как с вами связаться? <span>(необязательно)</span></label><input id="contact" name="contact" placeholder="Телефон или имя ВКонтакте" autocomplete="tel">
+        <button class="button full" type="submit">Подготовить обращение <span>↗</span></button>
+        <p class="form-help">Форма подготовит текст сообщения. Фотографии нужно прикрепить вручную в диалоге ВКонтакте.</p>
+        <div class="form-result" id="form-result" hidden><h3>Обращение готово</h3><textarea id="message" rows="5" readonly aria-label="Текст обращения"></textarea><div class="result-actions"><button type="button" class="button secondary" id="copy-message">Скопировать</button><a class="button" href="https://vk.ru/avtokuzoff" target="_blank" rel="noopener">Открыть ВКонтакте ↗</a></div><p id="copy-status" role="status" class="form-help">Скопируйте текст и прикрепите выбранные фотографии в сообщении сообществу.</p></div>
+      </form>
+    </section>
+    <section class="process section shell" id="process"><div class="section-head"><h2>Как проходит ремонт</h2><p>От первого обращения до получения автомобиля.</p></div><ol class="process-list"><li><span>01</span><h3>Оценка повреждений</h3><p>Обсуждаем состояние кузова и объём работ.</p></li><li><span>02</span><h3>Согласование</h3><p>Уточняем стоимость и сроки ремонта.</p></li><li><span>03</span><h3>Ремонт и покраска</h3><p>Выполняем согласованные работы.</p></li><li><span>04</span><h3>Получение авто</h3><p>Осматриваем результат вместе с вами.</p></li></ol></section>
+  </main>
+  <footer id="contacts"><div class="shell footer-main"><div><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>АВТОКУЗО<span class="red">FF</span><small>КУЗОВНАЯ МАСТЕРСКАЯ</small></span></a><h2>Кузовные работы<br>в Колпино.</h2></div><div class="footer-contact"><p>Санкт-Петербург, г. Колпино</p><p>Уточните адрес, график и условия ремонта в сообществе мастерской.</p><a class="button" href="https://vk.ru/avtokuzoff" target="_blank" rel="noopener">Написать ВКонтакте <span>↗</span></a></div></div><div class="shell footer-bottom"><span>© АВТОКУЗОFF</span><span>Демонстрационная версия сайта</span><a href="#top">Наверх ↑</a></div></footer>
+</body>
+</html>
